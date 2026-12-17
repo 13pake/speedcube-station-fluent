@@ -1,0 +1,11 @@
+{
+    "scope": "x_escla_speedcub_1",
+    "scopeId": "332e6a82938d13d04808f1c21103d65f",
+    "name": "Speedcube Station",
+    "licensing": {
+        "enforceLicense": "none"
+    },
+    "description": "Trevor's speedcube service application",
+    "logo": "1c3e6a82938d13d04808f1c21103d699",
+    "ideCreated": "SNS"
+}
