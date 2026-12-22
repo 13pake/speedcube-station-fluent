@@ -81,6 +81,10 @@ declare global {
                         table: 'sys_security_acl'
                         id: 'f0de2ac2938d13d04808f1c21103d66d'
                     }
+                    mock_service_completion_notification: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '23559105c56f46a6b3bfa3dfe6726c2c'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: 'f83fe376233e403a8947050d1a74a3c5'
