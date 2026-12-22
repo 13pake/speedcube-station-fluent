@@ -1,0 +1,89 @@
+# Speedcube Station
+
+A ServiceNow speedcube service application in scope `x_escla_speedcub_1`.
+The app runs on ServiceNow; local tooling builds its Fluent source into installable metadata.
+
+## Local setup
+
+Use nvm to select Node 22.23.5 (npm 10.9.9 was used for the initial local build):
+
+```sh
+nvm use
+npm ci
+npm run build
+```
+
+The repository pins ServiceNow SDK 4.15.0 and Glide 27.0.5. The lockfile preserves
+the resolved dependency tree. Build output goes into the ignored `dist/` folder.
+Building does not install the app into an instance.
+
+If `nvm` is unavailable in a shell, load it first:
+
+```sh
+source "$HOME/.nvm/nvm.sh"
+```
+
+## Source and commands
+
+- `src/fluent/generated/`: converted metadata, the identity registry `keys.ts`, and referenced server scripts.
+- `now.config.json`: application scope and packaging configuration.
+- `npm run build`: build the app locally.
+- `npm run types`: retrieve type definitions from an authenticated instance.
+- `npm run transform`: synchronize instance metadata into local Fluent source; review or save local changes first.
+- `npm run deploy`: install the latest build into the authenticated instance. Build first and verify the target instance before deploying.
+
+Instance access uses the SDK's supported authentication flow, separately from GitHub:
+
+```sh
+npx now-sdk auth --add https://escapementlabs.service-now.com
+```
+
+Keep credentials in the SDK credential store, outside source and notes.
+
+For the saved `escapement` alias, deploy from an interactive terminal:
+
+```sh
+npm run build
+npm run deploy -- --auth escapement
+```
+
+This instance requests a fresh six-digit authenticator code during deployment.
+Saving Basic credentials does not eliminate that challenge. On December 22,
+deployment from the agent's non-interactive command runner stopped at MFA before
+installation; enter the code in your own terminal when prompted.
+
+## Verified checkpoint
+
+On December 22, 2026, commit `7d294f1` built successfully locally using Node
+22.23.5, npm 10.9.9, and SDK 4.15.0. The build left tracked source, including
+`keys.ts`, unchanged. This verifies compilation, not instance behavior or form
+stability after installation. The saved `escapement` alias was verified to target
+`https://escapementlabs.service-now.com` as `Trevor`. Trevor subsequently supplied
+an installation-completed message from his terminal. Automatic publication of
+`Notify owner when service completes` failed because its action body is empty
+(`At least one Component Instance is required to publish a flow`). Trevor subsequently confirmed the form still looks good and the BR runs correctly.
+These are user-reported checks; detailed scenario results and ACL testing are not recorded.
+
+
+## Mock notification change
+
+Local branch `feat/mock-service-notification`, commit `100b598`, adds one Core
+Log action to the previously empty notification flow. The build passed with SDK
+4.15.0; the SDK generated the action identity in `keys.ts`. Trevor supplied
+`Flow activation complete: 1/1 succeeded` after deployment, confirming publication.
+Trevor then closed a new request and confirmed the mock message appeared in its
+flow execution. Build, deployment, publication, and this user-reported execution
+check have succeeded; branch push and PR review remain pending.
+
+After deploying from your interactive terminal, confirm the flow publishes
+without the empty-component warning. Save a fresh, valid service request in Open
+or WIP, then update it to Closed Complete. In the flow execution details, check
+that the Log action completed with:
+
+```text
+[Speedcube Station] Mock owner notification: service request is Closed Complete. Email not sent.
+```
+
+The existing `once` trigger strategy remains in place. Editing a closed request
+should not trigger again; use a fresh request to test completion. This mock only
+logs and does not send email or resolve a recipient.
