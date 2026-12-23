@@ -105,4 +105,33 @@ warning is non-blocking.
 Trevor confirmed successful deployment, a correct-looking form, and the revised
 validation message: `Confirm smooth turns before returning the cube.` Element
 cleanup has not been independently queried, and repeat-transform stability has
-not been tested.
+since been checked: a no-change transform flipped six flow-key deletion flags,
+and a normal build restored the working tree exactly to the committed version.
+
+## ATF regression tests
+
+`src/fluent/tests/service-completion.now.ts` defines three server-side tests in
+**Speedcube Station - Service completion**:
+
+- Incomplete Clean & lube cannot close.
+- Complete Competition tune closes (including tension setting `'0'`).
+- Magnet adjustment cannot close for a cube without adjustable magnets.
+
+Each test creates and impersonates its own user with the existing speedcuber,
+technician, and `itil` roles, creates fresh fixtures, validates their setup,
+attempts the update, and validates the persisted state. The ITIL role is an
+explicit test-context assumption: the inherited Task state write ACL requires
+`itil` or `task_editor`. ACL enforcement remains enabled; application ACLs and
+role definitions are unchanged.
+
+The first suite run failed all three tests. The revision adds ITIL and setup
+checks, and validates persisted state after every closure attempt. The second
+run passed valid completion and correctly reached BR aborts in the two negative
+cases. Their interim update-success assertions were wrong and are restored to
+`record_not_updated`. Both final WIP checks remain. The corrected deployment/run is
+complete: Trevor reported all three tests passed together on the third run.
+
+After deploying with `npm run deploy -- --auth escapement`, open Automated Test
+Framework > Test Suites, find the suite by name, and select Run Suite on the
+development instance. These server-only tests do not need a client browser
+runner. Review all three results; build success does not mean the tests passed.
