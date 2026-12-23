@@ -73,7 +73,7 @@ Log action to the previously empty notification flow. The build passed with SDK
 `Flow activation complete: 1/1 succeeded` after deployment, confirming publication.
 Trevor then closed a new request and confirmed the mock message appeared in its
 flow execution. Build, deployment, publication, and this user-reported execution
-check have succeeded; branch push and PR review remain pending.
+check have succeeded. The change was merged into `main` through PR #1.
 
 After deploying from your interactive terminal, confirm the flow publishes
 without the empty-component warning. Save a fresh, valid service request in Open
@@ -87,3 +87,22 @@ that the Log action completed with:
 The existing `once` trigger strategy remains in place. Editing a closed request
 should not trigger again; use a fresh request to test completion. This mock only
 logs and does not send email or resolve a recipient.
+
+## Instance-to-source synchronization
+
+The validation message was edited on the instance and retrieved with
+`npm run transform -- --auth escapement`. The whole-app transform also captured
+published-flow metadata and a dedicated request `Form(...)` definition. The
+older standalone section definition overlapped that form and caused a duplicate
+section build error; it was removed in favor of `Form(...)`.
+
+Normal and `--frozenKeys` builds passed after consolidation. Built XML preserves
+the form, section, and form-section link IDs, and all 13 fields in order. The
+Form API normalizes positions and generated new child element IDs. The existing
+blank section caption is retained to preserve its identity mapping; its build
+warning is non-blocking.
+
+Trevor confirmed successful deployment, a correct-looking form, and the revised
+validation message: `Confirm smooth turns before returning the cube.` Element
+cleanup has not been independently queried, and repeat-transform stability has
+not been tested.
