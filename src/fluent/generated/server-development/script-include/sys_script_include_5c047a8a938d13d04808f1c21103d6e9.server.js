@@ -37,7 +37,7 @@ SpeedcubeServicePolicy.prototype = {
         var missingMessages = {
             cleaned: 'Mark cleaning complete.',
             lubricated: 'Mark lubrication complete.',
-            test_turns_passed: 'Confirm that test turns passed.',
+            test_turns_passed: 'Confirm smooth turns before returning the cube.',
             tension_setting: 'Record the tension setting.',
             magnet_setting: 'Record the magnet setting.'
         };

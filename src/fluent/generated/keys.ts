@@ -13,9 +13,17 @@ declare global {
                         table: 'sys_flow_cat_variable_model'
                         id: '2178f0a72fc99f90856c8c2bcfa4e35c'
                     }
+                    '256c7446931557144808f1c21103d64d': {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '256c7446931557144808f1c21103d64d'
+                    }
                     '2bbfae06938d13d04808f1c21103d6af': {
                         table: 'sys_security_acl'
                         id: '2bbfae06938d13d04808f1c21103d6af'
+                    }
+                    '316c7446931557144808f1c21103d665': {
+                        table: 'sys_flow_record_trigger'
+                        id: '316c7446931557144808f1c21103d665'
                     }
                     '3f333a4a938d13d04808f1c21103d6d4': {
                         table: 'sys_script'
@@ -37,6 +45,10 @@ declare global {
                         table: 'sys_security_acl'
                         id: '5fbfae06938d13d04808f1c21103d66b'
                     }
+                    '616c7446931557144808f1c21103d64f': {
+                        table: 'sys_hub_trigger_instance_v2'
+                        id: '616c7446931557144808f1c21103d64f'
+                    }
                     '63bfae06938d13d04808f1c21103d695': {
                         table: 'sys_security_acl'
                         id: '63bfae06938d13d04808f1c21103d695'
@@ -45,9 +57,21 @@ declare global {
                         table: 'sys_package_dependency_m2m'
                         id: '63bfee06938d13d04808f1c21103d605'
                     }
+                    '696c7446931557144808f1c21103d60a': {
+                        table: 'sys_hub_flow_snapshot'
+                        id: '696c7446931557144808f1c21103d60a'
+                    }
+                    '696c7446931557144808f1c21103d60c': {
+                        table: 'sys_flow_cat_variable_model'
+                        id: '696c7446931557144808f1c21103d60c'
+                    }
                     '6bbfae06938d13d04808f1c21103d6d1': {
                         table: 'sys_wizard_answer'
                         id: '6bbfae06938d13d04808f1c21103d6d1'
+                    }
+                    '716c7446931557144808f1c21103d666': {
+                        table: 'sys_trigger_runner_mapping'
+                        id: '716c7446931557144808f1c21103d666'
                     }
                     '803e6a82938d13d04808f1c21103d674': {
                         table: 'sys_embedded_help_role'
@@ -68,6 +92,10 @@ declare global {
                     b4de2ac2938d13d04808f1c21103d65d: {
                         table: 'sys_security_acl'
                         id: 'b4de2ac2938d13d04808f1c21103d65d'
+                    }
+                    bd6c7446931557144808f1c21103d666: {
+                        table: 'sys_flow_trigger_plan'
+                        id: 'bd6c7446931557144808f1c21103d666'
                     }
                     bom_json: {
                         table: 'sys_module'
@@ -96,6 +124,28 @@ declare global {
                         id: '043e6a82938d13d04808f1c21103d669'
                         key: {
                             name: 'x_escla_speedcub_1.technician'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '094873bc7a38485a8bbc4e24f0c1f404'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'short_description'
+                            position: '13'
                         }
                     },
                     {
@@ -153,6 +203,28 @@ declare global {
                     },
                     {
                         table: 'sys_ui_element'
+                        id: '190d709cb2eb442992dc2e9e73bb0f31'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'active'
+                            position: '9'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
                         id: '19cf2246938d13d04808f1c21103d64d'
                         deleted: true
                         key: {
@@ -205,6 +277,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_hub_flow_input'
+                        id: '216c7446931557144808f1c21103d628'
+                        deleted: true
+                        key: {
+                            model: '696c7446931557144808f1c21103d60a'
+                            element: 'changed_fields'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '22b170af2f899f90856c8c2bcfa4e30e'
                         key: {
@@ -234,6 +315,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_hub_flow_input'
+                        id: '256c7446931557144808f1c21103d60e'
+                        deleted: true
+                        key: {
+                            model: '696c7446931557144808f1c21103d60a'
+                            element: 'current'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '26312a2ba10346f5b4df6e67cc6bb07d'
                         key: {
@@ -252,6 +342,16 @@ declare global {
                                     name: 'x_escla_speedcub_1.technician'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '296c7446931557144808f1c21103d62d'
+                        deleted: true
+                        key: {
+                            name: 'var__m_sys_hub_flow_input_696c7446931557144808f1c21103d60a'
+                            element: 'changed_fields'
+                            language: 'en'
                         }
                     },
                     {
@@ -285,6 +385,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: '352c38eb2fc99f90856c8c2bcfa4e360'
+                        key: {
+                            sys_ui_form: {
+                                id: '792c38eb2fc99f90856c8c2bcfa4e35d'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '3a49d36105fc4a4f86f360501631d37d'
                         key: {
@@ -294,12 +417,56 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '3ab26ce5762c4f8d9c90123da668a283'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'parent'
+                            position: '11'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '3e7450b09ccc460a9506f8f055a3377d'
                         key: {
                             name: 'x_escla_speedcub_1_service_request'
                             element: 'magnet_setting'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '3ec388509fb84320909b9c43d6fcf7ad'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'work_notes'
+                            position: '15'
                         }
                     },
                     {
@@ -389,6 +556,50 @@ declare global {
                     },
                     {
                         table: 'sys_ui_element'
+                        id: '5794ae40d6b94373b146c4f1f6460311'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'cleaned'
+                            position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '590bf1bc1a4644a4abd501a20820a2f6'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '8'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
                         id: '59cf2246938d13d04808f1c21103d64f'
                         deleted: true
                         key: {
@@ -406,6 +617,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '5b25ca60dd5c4a8e91b4623820991681'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'lubricated'
+                            position: '4'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '5b88b4a72fc99f90856c8c2bcfa4e307'
                         deleted: true
@@ -413,6 +646,28 @@ declare global {
                             name: 'var__m_sys_hub_flow_input_a97830a72fc99f90856c8c2bcfa4e317'
                             element: 'table_name'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '5cd716bbf9dc4433b85c5b831a4e5adc'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'magnet_setting'
+                            position: '6'
                         }
                     },
                     {
@@ -480,6 +735,16 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '696c7446931557144808f1c21103d617'
+                        deleted: true
+                        key: {
+                            name: 'var__m_sys_hub_flow_input_696c7446931557144808f1c21103d60a'
+                            element: 'current'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '6ab170af2f899f90856c8c2bcfa4e30e'
                         key: {
@@ -517,6 +782,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form'
+                        id: '792c38eb2fc99f90856c8c2bcfa4e35d'
+                        key: {
+                            name: 'x_escla_speedcub_1_service_request'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '7d59eb30d4a04477b7d84d09bdcdc4dc'
                         key: {
@@ -548,6 +827,28 @@ declare global {
                             }
                             element: 'adjustable_magnets'
                             position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '8915e4673b1c4517b12c13e1cb943ad4'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'test_turns_passed'
+                            position: '7'
                         }
                     },
                     {
@@ -650,6 +951,69 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'a3a914b64e2744a59c4c34d85f3dd38e'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_hub_flow_input'
+                        id: 'a56c7446931557144808f1c21103d631'
+                        deleted: true
+                        key: {
+                            model: '696c7446931557144808f1c21103d60a'
+                            element: 'table_name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'a91cbfbcb377401d92eddde53ba7665f'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'service_type'
+                            position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'a96c7446931557144808f1c21103d636'
+                        deleted: true
+                        key: {
+                            name: 'var__m_sys_hub_flow_input_696c7446931557144808f1c21103d60a'
+                            element: 'table_name'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: 'acb67ce32fc99f90856c8c2bcfa4e3f7'
                         key: {
@@ -679,6 +1043,50 @@ declare global {
                                     name: 'x_escla_speedcub_1.speedcuber'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'b1cc4f7a350e467c8b1e61af198f4b53'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'state'
+                            position: '10'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'b270def6f7b843509e76ad4ae03f1e6e'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'speedcube'
+                            position: '1'
                         }
                     },
                     {
@@ -758,6 +1166,28 @@ declare global {
                             name: 'x_escla_speedcub_1_service_request'
                             element: 'lubricated'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'c7509e1dd4124d0680b2252b024ca26b'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '12'
                         }
                     },
                     {
@@ -881,6 +1311,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'e3ee9611433e40659754c3b91bb39ea6'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'description'
+                            position: '14'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'e4b67ce32fc99f90856c8c2bcfa4e3f9'
                         key: {
@@ -940,6 +1392,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'f7477c272fc99f90856c8c2bcfa4e305'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -957,6 +1410,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'f7477c272fc99f90856c8c2bcfa4e306'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -974,6 +1428,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'f7477c272fc99f90856c8c2bcfa4e307'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -991,6 +1446,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'f7477c272fc99f90856c8c2bcfa4e308'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1008,6 +1464,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'f7477c272fc99f90856c8c2bcfa4e309'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1025,6 +1482,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'f7477c272fc99f90856c8c2bcfa4e30a'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1042,6 +1500,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'f7477c272fc99f90856c8c2bcfa4e30b'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1054,6 +1513,28 @@ declare global {
                             }
                             element: 'description'
                             position: '15'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'f77720fdece74bfbab218060e156aa67'
+                        key: {
+                            sys_ui_section: {
+                                id: '51cf2246938d13d04808f1c21103d647'
+                                key: {
+                                    name: 'x_escla_speedcub_1_service_request'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'tension_setting'
+                            position: '5'
                         }
                     },
                     {
@@ -1077,6 +1558,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e304'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1094,6 +1576,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e305'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1111,6 +1594,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e306'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1128,6 +1612,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e307'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1145,6 +1630,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e308'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1162,6 +1648,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e309'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1179,6 +1666,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e30a'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
@@ -1196,6 +1684,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'ff477c272fc99f90856c8c2bcfa4e30b'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '51cf2246938d13d04808f1c21103d647'
